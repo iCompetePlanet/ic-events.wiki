@@ -1,5 +1,5 @@
 1. [Install Node 5.6.0+](https://nodejs.org/en/)
-2. Register for an account on [StrongLoop])(www.strongloop.com)
+2. Register for an account on [StrongLoop](www.strongloop.com)
 3. Install StrongLoop
   1. `npm install -g strongloop`
 4. Clone our Git repo
